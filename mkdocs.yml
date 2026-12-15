@@ -15,6 +15,10 @@ nav:
   - FAQ: faq.md
   - Contributing: CONTRIBUTING.md
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript:
+  - javascripts/goatcounter.js
+
 theme:
   name: material
   greetings: Welcome to the Approxyclock website
